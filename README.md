@@ -1,6 +1,6 @@
 # Trabalho Prático - Desenvolvimento de App Flutter: Explore Mundo
 
-**Autor:** HOBLOT  
+**Autor:** Carlos Henrique ferreira
 **Data:** 10 de Abril de 2026
 
 ## 1. Contextualização
